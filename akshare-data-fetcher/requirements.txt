@@ -1,0 +1,22 @@
+# AKShare Data Fetcher 依赖列表
+
+# 核心依赖
+akshare>=1.10.0
+pandas>=1.5.0
+numpy>=1.21.0
+
+# 数据验证和监控
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+
+# 可选依赖（用于技术指标）
+# ta-lib>=0.4.24  # 需要单独安装TA-Lib C库
+
+# 报告生成
+jinja2>=3.1.0  # 用于HTML报告生成
+
+# 定时任务
+schedule>=1.2.0  # 可选，用于更复杂的调度
+
+# 日志和配置
+python-dotenv>=1.0.0  # 可选，用于环境变量管理

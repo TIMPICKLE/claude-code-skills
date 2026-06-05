@@ -1,0 +1,27 @@
+{
+  "stock_codes": [
+    "300227",
+    "688271",
+    "600519",
+    "300750"
+  ],
+  "data_types": [
+    "realtime",
+    "historical",
+    "fund_flow",
+    "technical"
+  ],
+  "schedule_interval_minutes": 30,
+  "report_format": "json",
+  "report_save_path": "~/.claude/skills/akshare-data-fetcher/reports",
+  "alert_thresholds": {
+    "overall_score_min": 60,
+    "completeness_min": 80,
+    "timeliness_min": 70
+  },
+  "notification": {
+    "enabled": false,
+    "email": "",
+    "webhook": ""
+  }
+}
